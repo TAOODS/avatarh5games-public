@@ -1,0 +1,25 @@
+{
+  "name": "avatar-h5-games",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "角编 H5 小游戏开发模板",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "pack": "vite build && node scripts/pack-dist.mjs",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --test tests/inventory.test.ts tests/gameSave.test.ts tests/openContext.test.ts"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
