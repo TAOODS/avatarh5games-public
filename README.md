@@ -2,6 +2,8 @@
 
 用 React、TypeScript 和 Vite 制作能在角编 WebView 中打开的 H5 小游戏。在自己的副本里可以修改玩法、公共模块和开发流程。使用 AI 时，直接描述要实现的效果即可。
 
+**想把制作交给 AI？** 下载 [AI 制作与转换委托书（单个 Markdown 文件）](AI-GAME.md)，交给能读写工程、运行终端的 AI。已有游戏时，同时打开原游戏工程。
+
 ## 开始制作
 
 1. [下载工程源码 ZIP](https://github.com/TAOODS/avatarh5games-public/archive/refs/heads/main.zip)，完整解压，用编程工具打开含 `package.json` 的文件夹。
