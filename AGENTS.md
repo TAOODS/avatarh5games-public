@@ -18,6 +18,6 @@
 
 ## 完成前
 
-用 `git status --short` 和 `git diff HEAD -- <相关路径>` 检查本次变更（已初始化且有提交的仓库），区分本次修改与用户原有工作。玩法任务发现意外涉及上表文件时，收回自己引入的无关修改。改底座时运行相关测试和 `npm run build`，说明兼容性影响。桥接或生命周期的真机验证记录 Android / iOS 实测结果。
+用 `git status --short` 和 `git diff HEAD -- <相关路径>` 检查本次变更（已初始化且有提交的仓库），区分本次修改与用户原有工作。玩法任务发现意外涉及上表文件时，收回自己引入的无关修改。改底座时运行相关测试和 `npm run build`，说明兼容性影响。外部创作者可让 AI 检查玩法逻辑、测试结果和上传包内容。游戏发布后，创作者只需把游戏名称发给运营同学，后续角编关联、入口配置和验证由运营侧安排。
 
-[创建玩法](docs/new-game.md) · [制作流程](docs/project.md) · [打包和真机验证](docs/packaging.md)
+[创建玩法](docs/new-game.md) · [制作流程](docs/project.md) · [打包与发布](docs/packaging.md)
